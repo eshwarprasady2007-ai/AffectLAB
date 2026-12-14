@@ -1,0 +1,6 @@
+{
+  "name": "AffectLab — Real-Time Emotion Detection",
+  "description": "Real-time facial emotion detection, FACS action unit telemetry, and valence-arousal affect analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
